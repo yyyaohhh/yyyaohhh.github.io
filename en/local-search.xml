@@ -52,6 +52,8 @@
     
     <categories>
       
+      <category>Events</category>
+      
       <category>ARTIS Zoo</category>
       
       <category>University of Amsterdam</category>
@@ -306,11 +308,11 @@
       
       <category>Iceland</category>
       
-      <category>Museum</category>
+      <category>Museums</category>
       
       <category>Icelandic Phallological Museum</category>
       
-      <category>Church</category>
+      <category>Churches</category>
       
       <category>Hallgrímskirkja</category>
       
@@ -374,7 +376,7 @@
     
     <categories>
       
-      <category>Daily</category>
+      <category>Daily Life</category>
       
       <category>Store visit</category>
       
@@ -405,7 +407,7 @@
     
     <categories>
       
-      <category>Daily</category>
+      <category>Daily Life</category>
       
       <category>Store visit</category>
       
@@ -436,7 +438,7 @@
     
     <categories>
       
-      <category>Daily</category>
+      <category>Daily Life</category>
       
       <category>Store visit</category>
       
@@ -467,7 +469,7 @@
     
     <categories>
       
-      <category>Daily</category>
+      <category>Daily Life</category>
       
       <category>Store visit</category>
       
